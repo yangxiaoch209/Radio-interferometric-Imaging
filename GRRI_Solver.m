@@ -120,7 +120,7 @@ for  i      =         1 : NN
         
         Off           =               (CurCol-1)*N + CurRow;
         
- [CurPatchIndx, Wei]  =               PatchSearch(PatchSetT, CurRow, CurCol, Off, ArrayNo, SearchWin, I, Opts.hp);
+ [CurPatchIndx, Wei]  =               PatchSearch_GRRI(PatchSetT, CurRow, CurCol, Off, ArrayNo, SearchWin, I, Opts.hp);
         
         CurArray      =               PatchSet(:, CurPatchIndx); 
         
